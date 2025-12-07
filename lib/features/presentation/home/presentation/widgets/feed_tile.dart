@@ -11,7 +11,6 @@ class FeedTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GestureDetector(
-      behavior: HitTestBehavior.opaque,
       onTap: () {
         Navigator.of(
           context,
